@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "decorativeblocks:block/crystal_pillar_top",
+    "side": "decorativeblocks:block/crystal_pillar_side"
+  }
+}
